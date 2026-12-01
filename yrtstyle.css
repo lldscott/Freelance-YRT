@@ -1,0 +1,134 @@
+    body {
+        background-color: rgba(252, 252, 252, 0.345);
+        font-family: Arial, sans-serif;
+        font-size: 24px;
+    }
+    nav {
+        background-color: #631c56;
+        color: white;
+        padding: 1rem;
+    }
+    nav ul {
+        list-style-type: none;
+        display: inline;
+        margin-right: 20px;
+    }
+    nav ul li {
+        display: inline;
+        margin-right: 10px;
+        
+    }
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+    }
+    .image-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 1rem;
+        padding: 1rem;
+    }
+    .contact-form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 1rem;
+        padding: 1rem;
+    }
+
+    @media (max-width: 600px) {
+        body {
+            font-size: 18px;
+        }
+        nav {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 0.5rem;
+        }
+        nav ul {
+            display: flex;
+            margin-right: 1rem;
+        }
+        nav ul li {
+            display: block;
+            margin-right: 1rem;
+            margin-bottom: 10px;
+        }
+        .image-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            
+        }
+    }
+    :root{
+    --ink:#1b1622;
+    --ink-soft:#453c52;
+    --muted:#6f6579;
+    --paper:#faf8f4;
+    --card:#ffffff;
+    --line:#e4ded6;
+    --plum:#6b3fa0;
+    --plum-soft:#f1ebf8;
+    --gold:#b47c1b;
+    --gold-soft:#fbf0da;
+    --teal:#1f6f6b;
+    --teal-soft:#e2f1ef;
+    --rose:#a83a5b;
+    --rose-soft:#fbe8ed;
+    --radius:14px;
+    --shadow:0 1px 2px rgba(27,22,34,.06), 0 8px 24px rgba(27,22,34,.06);
+  }
+         /* ---------- outline ---------- */
+  .pillar{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 28px;margin-bottom:22px;box-shadow:var(--shadow);
+    border-left:5px solid var(--pc,var(--plum));
+  }
+  .pillar > h3{margin-top:0;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .pillar > h3 .pn{color:var(--pc,var(--plum));font-variant-numeric:tabular-nums}
+  .pillar .who{font-size:13.5px;color:var(--muted);margin:0 0 4px}
+    .mod{border-top:1px dashed var(--line);padding-top:16px;margin-top:16px}
+  .mod-head{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin-bottom:4px}
+  .mod-head .mn{font-variant-numeric:tabular-nums;color:var(--muted);font-size:14px;font-weight:600}
+  .mod-head .mt{font-weight:650;font-size:16.5px}
+  .mod p.desc{margin:2px 0 10px;color:var(--ink-soft);font-size:15px}
+  .mod ul{margin:6px 0 0;padding-left:20px;color:var(--ink-soft);font-size:14.5px}
+  .mod ul li{margin-bottom:3px}
+  .mod ul li::marker{color:var(--plum)}
+
+    /* ---------- badges ---------- */
+  .badge{
+    display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;
+    letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:6px;
+    vertical-align:middle;white-space:nowrap;
+  }
+  .b-free{background:var(--teal-soft);color:var(--teal);border:1px solid #bcded9}
+  .b-paid{background:var(--gold-soft);color:var(--gold);border:1px solid #ecd6a8}
+  .b-mixed{background:var(--plum-soft);color:var(--plum);border:1px solid #ddcdf0}
+  .b-cal{background:var(--rose-soft);color:var(--rose);border:1px solid #f2c9d5}
+  .b-svc{background:#eceef3;color:#43506b;border:1px solid #d6dbe6}
+
+  .legend{display:flex;flex-wrap:wrap;gap:22px;margin-top:20px;padding:18px 20px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius)}
+  .legend div{font-size:13.5px;color:var(--muted);max-width:30ch}
+  .legend strong{display:block;margin-bottom:2px}
+  .text-center {
+    text-align: center;
+  }
+
+footer {
+    text-align: center;
+    padding: 8px;
+    margin-top: 650px;
+    position: relative;
+    z-index: 0;
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+}
+footer a {
+    color: white;
+    text-decoration: none;
+}
